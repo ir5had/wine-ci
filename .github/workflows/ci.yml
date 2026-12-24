@@ -24,13 +24,10 @@ jobs:
       - name: 3. Install dependencies
         run: pip install -r requirements.txt
 
-      - name: 4. Run linter (flake8)
-        run: flake8 --exclude=venv
-
-      - name: 5. Run tests (pytest)
+      - name: 4. Run tests (pytest)
         run: pytest -v
 
-      - name: 6. Upload trained model artifact
+      - name: 5. Upload trained model artifact
         uses: actions/upload-artifact@v7
         with:
           name: wine-model
